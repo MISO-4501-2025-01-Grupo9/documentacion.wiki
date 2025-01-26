@@ -45,9 +45,4 @@ A continuación, encontrarás enlaces a la documentación generada **semana a se
 
 ---
 
-## Próximos Pasos
-
-- Mantener la Wiki actualizada al final de cada semana con **nuevos documentos, actas y entregas**.
-- Incluir en cada semana la planeación, las tareas realizadas y los resultados obtenidos.
-
 ¡Gracias por visitar la Wiki de nuestro proyecto! Cualquier duda o comentario, no dudes en contactar a uno de los miembros del **Equipo 9**.
