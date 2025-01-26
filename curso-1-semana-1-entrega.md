@@ -9,22 +9,21 @@ A continuación, presentamos los entregables de esta semana:
 ## :dart: Épicas y Features Asociados al Proyecto
 
 Accede a la lista completa de épicas y features definidas para los componentes web y móvil en el siguiente enlace:
-[Épicas y Features](../../wiki/Epicas-y-Features)
+[Épicas y Features](https://github.com/orgs/MISO-4501-2025-01-Grupo9/projects/2)
 
 ---
 
 ## :memo: Acta de Constitución del Proyecto
 
 El acta de constitución del proyecto describe el propósito, alcance, objetivos, roles y responsabilidades. Consulta el documento aquí:
-[Acta de Constitución del Proyecto](../../wiki/Acta-de-Constitucion)
+[Acta de Constitución del Proyecto](./files/Plantilla-Acta-de-Constitucion.pdf)
 
 ---
 
 ## :clipboard: Tablero del Proyecto
 
 El tablero de gestión de tareas y seguimiento fue configurado en GitHub Projects. Puedes acceder al tablero y explorar las tareas asignadas en este enlace:
-[Tablero del Proyecto](https://github.com/<tu-repositorio>/projects/1)
-(*Nota*: Actualiza `<tu-repositorio>` con la URL de tu repositorio).
+[Tablero del Proyecto](https://github.com/orgs/MISO-4501-2025-01-Grupo9/projects/1/views/1)
 
 ---
 
