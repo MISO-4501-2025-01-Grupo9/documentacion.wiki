@@ -21,7 +21,7 @@ A continuación, encontrarás enlaces a la documentación generada **semana a se
 
 ### Curso 1
 
-1. [Semana 1](#)
+1. [Semana 1](curso-1-semana-1-entrega)
 2. [Semana 2](#)
 3. [Semana 3](#)
 4. [Semana 4](#)
