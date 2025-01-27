@@ -35,7 +35,6 @@ En este video mostramos las evidencias del trabajo realizado durante esta semana
 - Creación del acta de constitución.
 
 Mira el video aquí:
-[Video de Evidencias - Semana 1](#)
-(*Nota*: Reemplaza `#` con el enlace al video).
+[Video de Evidencias - Semana 1](https://uniandes.voicethread.com/myvoice/thread/29799937)
 
 ---
