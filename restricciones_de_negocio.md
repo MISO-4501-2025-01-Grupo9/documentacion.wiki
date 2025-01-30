@@ -30,7 +30,7 @@ El componente web del sistema debe ser desarrollado utilizando Angular para el f
 |---|---|
 |**Objetivo de la restricción**|Definir el marco de trabajo para el desarrollo del front-end web.|
 |**Usuario que expresa esta restricción**|Director de Tecnología |
-|**Justificación para esta restricción**|Posiblemente se debe a la experiencia previa del equipo de desarrollo con Angular o a una decisión estratégica de la empresa por estandarizar tecnologías.|
+|**Justificación para esta restricción**|Experiencia previa del equipo de desarrollo con Angular.|
 |**Cómo considera que pueda afectar la arquitectura del sistema esta restricción**|Define la tecnología a utilizar en la capa de presentación del componente web. Esto implica que la arquitectura debe ser compatible con Angular y que los desarrolladores deben tener experiencia en este framework. Afecta la selección de librerías y herramientas de desarrollo, y la forma en que se integrará el front-end con el back-end.|
 
 ### Restricción 4
@@ -41,7 +41,7 @@ El componente web del sistema debe ser desarrollado utilizando Python con Flask 
 |---|---|
 |**Objetivo de la restricción**|Definir el lenguaje de programación y el framework para el desarrollo del back-end web.|
 |**Usuario que expresa esta restricción**|Director de Tecnología |
-|**Justificación para esta restricción**|Posiblemente se debe a la experiencia del equipo de desarrollo con Python y Flask, o a una decisión estratégica de la empresa por utilizar tecnologías que faciliten el desarrollo de APIs RESTful de alto rendimiento.|
+|**Justificación para esta restricción**|Experiencia del equipo de desarrollo con Python y Flask|
 |**Cómo considera que pueda afectar la arquitectura del sistema esta restricción**|Define la tecnología a utilizar en la capa de lógica de negocio y acceso a datos del componente web. Esto implica que la arquitectura debe ser compatible con Python y Flask, y que los desarrolladores deben tener experiencia en estas tecnologías. Afecta la selección de librerías, herramientas de desarrollo y bases de datos, y la forma en que se implementarán los servicios web y la integración con el front-end.|
 
 ### Restricción 5
@@ -74,5 +74,18 @@ La infraestructura de cómputo y servicios en la nube para el sistema se debe im
 |---|---|
 |**Objetivo de la restricción**| Definir la plataforma de nube a utilizar.|
 |**Usuario que expresa esta restricción**| Director de Tecnología |
-|**Justificación para esta restricción**| Posiblemente se debe a la experiencia previa del equipo de desarrollo con GCP, o a una decisión estratégica de la empresa por utilizar una plataforma específica, o se puede deber a que ya se tiene una parte del sistema sobre esta nube.|
+|**Justificación para esta restricción**| Se debe a la experiencia previa del equipo de desarrollo con GCP|
 |**Cómo considera que pueda afectar la arquitectura del sistema esta restricción**| La arquitectura del sistema debe ser diseñada teniendo en cuenta los servicios y las capacidades que ofrece GCP. Se deben utilizar los servicios de GCP de manera óptima para cumplir con los requisitos de la aplicación y las restricciones del proyecto. Afecta la selección de servicios de cómputo, almacenamiento, bases de datos, redes, seguridad, entre otros. Además, implica que el equipo de desarrollo debe tener conocimientos y experiencia en el uso de GCP.|
+
+
+### Restricción 8
+
+El componente movil del sistema debe ser desarrollado utilizando Kotlin para Android
+
+
+|  | **Restricciones de tecnología** |
+|---|---|
+|**Objetivo de la restricción**| Definir lenguaje del componente movil.|
+|**Usuario que expresa esta restricción**| Director de Tecnología |
+|**Justificación para esta restricción**| Se debe a la experiencia previa del equipo de desarrollo con Kotlin|
+|**Cómo considera que pueda afectar la arquitectura del sistema esta restricción**| Define la tecnología a utilizar en la aplicación movil. Esto implica que la arquitectura debe ser compatible con Kotlin y Android, y que los desarrolladores deben tener experiencia en estas tecnologías. Afecta la selección de librerías y herramientas de desarrollo.|
