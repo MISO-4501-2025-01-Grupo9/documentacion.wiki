@@ -1,7 +1,9 @@
 Objetivos
 
-Objetivo 1
+### Objetivo 1
 Incrementar la participación de mercado en un 3% anual durante los próximos 4 años, alcanzando todos los lugares de cada país, incluso en zonas remotas, y mejorando el servicio de venta y distribución de productos.
+
+
 
 |Objetivo de negocio|
 |---|---|
@@ -39,3 +41,7 @@ Mejorar la precisión en la compra y gestión de inventarios para evitar la sobr
 |Tiempo de cumplimiento| Continuo (mejora constante)|
 |Mejora esperada al negocio| Optimización del capital de trabajo, reducción de costos de almacenamiento y aumento de la satisfacción del cliente por disponibilidad de productos.|
 |Cómo considera que pueda afectar la arquitectura del sistema este objetivo| Este objetivo implica que la arquitectura del sistema debe ser capaz de integrar y procesar grandes volúmenes de datos de diferentes fuentes (ventas, inventarios, proveedores, eventos del mercado) para generar información precisa y oportuna para la toma de decisiones. Se requiere la implementación de algoritmos de análisis y pronóstico de demanda, así como una alta capacidad de integración entre los módulos de compras, ventas e inventarios. La arquitectura debe ser flexible para adaptarse a cambios en las condiciones del mercado y a la incorporación de nuevas fuentes de información.|
+
+***
+
+***
