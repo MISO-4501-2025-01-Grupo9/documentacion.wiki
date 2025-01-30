@@ -31,12 +31,12 @@
 |**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura debe soportar un manejo eficiente y confiable de la información asociada a los inventarios en bodegas, incluyendo fechas de vencimiento y la rotación de productos (PEPS - Primero en Entrar, Primero en Salir). Se requiere una trazabilidad precisa de los productos y alertas tempranas sobre fechas de vencimiento próximas. El sistema debe ser capaz de integrar esta información con los módulos de compras y ventas para optimizar las decisiones de compra y la asignación de inventario.|
 
 ### Objetivo 4
-**Mejorar la precisión en la compra y gestión de inventarios para evitar la sobrecompra de productos de baja rotación y el desabastecimiento de productos de alta demanda en el próximo año.**
+**Mejorar la precisión en la compra y gestión de inventarios para evitar la sobrecompra de productos de baja rotación en un 50% y el desabastecimiento de productos de alta demanda en el próximo año.**
 
 ||Objetivo de negocio|
 |---|---|
-|**Descripción del objetivo**|Mejorar la precisión en la compra y gestión de inventarios|
-|**Tiempo de cumplimiento**| Continuo (mejora constante)|
+|**Descripción del objetivo**|Mejorar la precisión en la compra y gestión de inventarios en un 50%|
+|**Tiempo de cumplimiento**| 1 año |
 |**Mejora esperada al negocio**| Optimización del capital de trabajo, reducción de costos de almacenamiento y aumento de la satisfacción del cliente por disponibilidad de productos.|
 |**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura del sistema debe ser capaz de integrar y procesar grandes volúmenes de datos de diferentes fuentes (ventas, inventarios, proveedores, eventos del mercado) para generar información precisa y oportuna para la toma de decisiones. Se requiere la implementación de algoritmos de análisis y pronóstico de demanda, así como una alta capacidad de integración entre los módulos de compras, ventas e inventarios. La arquitectura debe ser flexible para adaptarse a cambios en las condiciones del mercado y a la incorporación de nuevas fuentes de información.|
 
