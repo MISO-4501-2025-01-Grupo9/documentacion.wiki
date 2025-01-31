@@ -8,7 +8,7 @@
 |**Descripción del objetivo**| Incrementar la participación de mercado|
 |**Tiempo de cumplimiento**| 4 años|
 |**Mejora esperada al negocio**| Crecimiento del 3% en participación de mercado, expansión geográfica y mejora en la satisfacción del cliente.|
-|**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura del sistema debe ser escalable para soportar el crecimiento en el número de usuarios (vendedores y clientes), el volumen de datos (productos, transacciones, zonas geográficas) y la concurrencia de operaciones. También requiere que el sistema sea disponible y confiable para operar en zonas remotas con posible conectividad limitada.|
+|**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura del sistema debe ser escalable para soportar el crecimiento en el número de usuarios (vendedores y clientes), el volumen de datos (productos, transacciones, zonas geográficas) y la concurrencia de operaciones. |
 
 ### Objetivo 2
 **Reducir el costo de errores en la entrega de pedidos en un 10% en los próximos dos años.**
@@ -38,5 +38,5 @@
 |**Descripción del objetivo**|Mejorar la precisión en la compra y gestión de inventarios en un 50%|
 |**Tiempo de cumplimiento**| 1 año |
 |**Mejora esperada al negocio**| Optimización del capital de trabajo, reducción de costos de almacenamiento y aumento de la satisfacción del cliente por disponibilidad de productos.|
-|**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura del sistema debe ser capaz de integrar y procesar grandes volúmenes de datos de diferentes fuentes (ventas, inventarios, proveedores, eventos del mercado) para generar información precisa y oportuna para la toma de decisiones. Se requiere la implementación de algoritmos de análisis y pronóstico de demanda, así como una alta capacidad de integración entre los módulos de compras, ventas e inventarios. La arquitectura debe ser flexible para adaptarse a cambios en las condiciones del mercado y a la incorporación de nuevas fuentes de información.|
+|**Cómo considera que pueda afectar la arquitectura del sistema este objetivo**| Este objetivo implica que la arquitectura del sistema debe ser capaz de integrar y procesar grandes volúmenes de datos de diferentes fuentes (ventas, inventarios, proveedores, eventos del mercado) para generar información precisa y oportuna para la toma de decisiones. Se requiere la implementación de algoritmos de análisis y pronóstico de demanda, así como una alta capacidad de integración entre los módulos de compras, ventas e inventarios.|
 
