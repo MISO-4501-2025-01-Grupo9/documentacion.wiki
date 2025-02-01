@@ -30,19 +30,9 @@ Aquí están las Historias de Usuario de Arquitectura con un nombre, descripció
 
 **Descripción:** Garantizar que el sistema genere rutas de entrega de manera rápida y óptima.
 
-**Historia:** Como Administrador de Logística, cuando genere las rutas de entrega, dado que el sistema opera normalmente, quiero que el sistema genere las rutas de forma óptima para poder planificar las entregas de manera eficiente, y esto debe suceder en menos de 30 segundos para la generación de rutas de 20 camiones.
-
+**Historia:** Como Administrador de Logística, cuando genere las rutas de entrega, dado que el sistema opera normalmente, quiero que el sistema genere las rutas de forma óptima para poder planificar las entregas de manera eficiente, y esto debe suceder en menos de 30 segundos.
 ---
 
-**Historia de Usuario de Arquitectura 4: Disponibilidad y Escalabilidad - Solicitud de Recomendación de Productos**
-
-**Nombre:** Recomendaciones de Productos Disponibles y Escalables
-
-**Descripción:** Asegurar que el sistema pueda manejar las solicitudes de recomendación de productos incluso durante los picos de demanda.
-
-**Historia:** Como Vendedor, cuando solicite recomendaciones de ubicación de productos, dado que el sistema se encuentra en un pico de demanda (hasta 100 solicitudes/minuto por una hora), quiero que el sistema genere las recomendaciones de ubicación de productos para poder ofrecer sugerencias a los tenderos, y esto debe suceder en el 100% de los casos durante la hora pico.
-
----
 
 **Historia de Usuario de Arquitectura 5: Seguridad - Acceso no Autorizado**
 
@@ -70,7 +60,7 @@ Aquí están las Historias de Usuario de Arquitectura con un nombre, descripció
 
 **Descripción:** Permitir la actualización y mejora del algoritmo de optimización de compras sin interrupciones significativas.
 
-**Historia:** Como Administrador del Sistema, cuando necesite modificar, actualizar o mejorar el algoritmo de optimización de compras, dado que el sistema se encuentra en ambiente de desarrollo/mantenimiento, quiero que el sistema permita la modificación del algoritmo sin afectar otras funcionalidades para poder adaptar el algoritmo a nuevas necesidades del negocio, y esto debe suceder en menos de 120 horas/hombre.
+**Historia:** Como Administrador del Sistema, cuando necesite modificar, actualizar o mejorar el algoritmo de optimización de compras, quiero que el sistema permita la modificación del algoritmo sin afectar otras funcionalidades para poder adaptar el algoritmo a nuevas necesidades del negocio, y esto debe suceder en menos de 120 horas/hombre.
 
 ---
 
@@ -80,17 +70,7 @@ Aquí están las Historias de Usuario de Arquitectura con un nombre, descripció
 
 **Descripción:** Permitir la actualización de las reglas tributarias y legales de forma eficiente y sin afectar otras funcionalidades.
 
-**Historia:** Como Administrador del Sistema, cuando necesite modificar las reglas tributarias y legales de un producto en un país, dado que el sistema se encuentra en ambiente de desarrollo/mantenimiento, quiero que el sistema permita la modificación de las reglas sin afectar otras funcionalidades para poder mantener el sistema actualizado de acuerdo a la legislación vigente, y esto debe suceder en menos de 120 horas/hombre.
-
----
-
-**Historia de Usuario de Arquitectura 9: Escalabilidad (Rutas)**
-
-**Nombre:** Generación de Rutas para Alta Demanda
-
-**Descripción:** Asegurar la generación de rutas de entrega durante picos de demanda.
-
-**Historia:** Como Administrador de Logística, cuando genere las rutas de entrega, dado que el sistema opera con alta demanda, quiero que el sistema genere las rutas de entrega de forma óptima para poder planificar las entregas de manera eficiente, y esto debe suceder en menos de 5 segundos, escalando a 100 camiones en periodos de 10 segundos.
+**Historia:** Como Administrador del Sistema, cuando necesite modificar las reglas tributarias y legales de un producto en un país, quiero que el sistema permita la modificación de las reglas sin afectar otras funcionalidades para poder mantener el sistema actualizado de acuerdo a la legislación vigente, y esto debe suceder en menos de 120 horas/hombre.
 
 ---
 
@@ -104,110 +84,101 @@ Aquí están las Historias de Usuario de Arquitectura con un nombre, descripció
 
 ---
 
-**Historia de Usuario de Arquitectura 11: Mantenibilidad (Reportes)**
+**Historia de Usuario de Arquitectura 11: Facilidad de modificación reportes**
 
 **Nombre:** Creación Sencilla de Nuevos Reportes
 
 **Descripción:** Permitir la creación de nuevos reportes de forma eficiente.
 
-**Historia:** Como Administrador del Sistema, cuando necesite crear un nuevo reporte, dado que el sistema se encuentra en ambiente de desarrollo/mantenimiento, quiero que el sistema permita la creación de nuevos reportes para poder obtener la información necesaria para la toma de decisiones, y esto debe suceder en menos de una hora/hombre.
+**Historia:** Como Administrador del Sistema, cuando necesite crear un nuevo reporte, quiero que el sistema permita la creación de nuevos reportes para poder obtener la información necesaria para la toma de decisiones, y esto debe suceder en menos de una 20 horas/hombre.
 
 ---
 
-**Historia de Usuario de Arquitectura 12: Latencia (Carga Masiva)**
+**Historia de Usuario de Arquitectura 12: Latencia en carga de productos**
 
 **Nombre:** Carga Eficiente de Productos
 
 **Descripción:** Permitir la carga rápida de información de productos.
 
-**Historia:** Como Administrador de Compras, cuando realice la carga masiva de información de productos de un fabricante, dado que el sistema opera normalmente, quiero que el sistema cargue la información de los productos para poder registrar nuevos productos de forma eficiente, y esto debe suceder en menos de 3 segundos.
+**Historia:** Como Administrador de Compras, cuando realice la carga masiva de información de productos de un fabricante, dado que el sistema opera normalmente, quiero que el sistema cargue la información de los productos para poder registrar nuevos productos de forma eficiente, y esto debe suceder en menos de 10 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 13: Latencia (Importación Datos)**
+**Historia de Usuario de Arquitectura 13: Latencia en importación de datos**
 
 **Nombre:** Importación Rápida de Datos
 
 **Descripción:** Asegurar la rápida importación de datos entre sistemas.
 
-**Historia:** Como Módulo de Compras, cuando importe información de los sistemas de ventas e inventarios, dado que el sistema opera normalmente, quiero que el sistema importe la información de los otros sistemas para poder tener información actualizada para la toma de decisiones, y esto debe suceder en menos de 2 segundos.
+**Historia:** Como Módulo de Compras, cuando importe información de los sistemas de ventas e inventarios, dado que el sistema opera normalmente, quiero que el sistema importe la información de los otros sistemas para poder tener información actualizada para la toma de decisiones, y esto debe suceder en menos de 30 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 14: Latencia (Optimización Compras)**
+**Historia de Usuario de Arquitectura 14: Latencia en la optimización compras**
 
 **Nombre:** Optimización Ágil de Compras
 
 **Descripción:** Obtener resultados rápidos del algoritmo de optimización de compras.
 
-**Historia:** Como Administrador de Compras, cuando ejecute el algoritmo de optimización de compras, dado que el sistema opera normalmente, quiero que el sistema genere el resultado del algoritmo para poder tomar decisiones de compra informadas, y esto debe suceder en menos de 4 segundos.
+**Historia:** Como Administrador de Compras, cuando ejecute el algoritmo de optimización de compras, dado que el sistema opera normalmente, quiero que el sistema genere el resultado del algoritmo para poder tomar decisiones de compra informadas, y esto debe suceder en menos de 30 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 15: Latencia (Notificación Entrega)**
+**Historia de Usuario de Arquitectura 15: Latencia en notificación de entrega**
 
 **Nombre:** Notificación Rápida de Tiempo de Entrega
 
 **Descripción:** Calcular y notificar rápidamente el tiempo de entrega de los pedidos.
 
-**Historia:** Como Vendedor, cuando cree un pedido, dado que el sistema opera normalmente, quiero que el sistema calcule y notifique el tiempo de entrega para poder informar al cliente la fecha de entrega de los productos, y esto debe suceder en menos de 2 segundos.
+**Historia:** Como Vendedor, cuando cree un pedido, dado que el sistema opera normalmente, quiero que el sistema calcule y notifique el tiempo de entrega para poder informar al cliente la fecha de entrega de los productos, y esto debe suceder en menos de 10 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 16: Latencia (Consulta Pedidos)**
+**Historia de Usuario de Arquitectura 16: Latencia en consulta de pedidos**
 
 **Nombre:** Consulta Inmediata del Estado de Pedidos
 
 **Descripción:** Permitir a los tenderos consultar el estado de sus pedidos rápidamente.
 
-**Historia:** Como Tendero, cuando consulte el estado de un pedido, dado que el sistema opera normalmente, quiero que el sistema muestre el estado del pedido para poder saber el estado de mi pedido, y esto debe suceder en menos de un segundo.
+**Historia:** Como Tendero, cuando consulte el estado de un pedido, dado que el sistema opera normalmente, quiero que el sistema muestre el estado del pedido para poder saber el estado de mi pedido, y esto debe suceder en menos de 5 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 17: Latencia (Localización Producto)**
+**Historia de Usuario de Arquitectura 17: Latencia en localización de productos**
 
 **Nombre:** Localización Rápida de Productos en Bodega
 
 **Descripción:** Permitir la rápida localización de productos dentro de la bodega.
 
-**Historia:** Como Administrador de Logística, cuando busque un producto en la bodega, dado que el sistema opera normalmente, quiero que el sistema localice el producto para poder ubicar los productos rápidamente, y esto debe suceder en menos de un segundo.
+**Historia:** Como Administrador de Logística, cuando busque un producto en la bodega, dado que el sistema opera normalmente, quiero que el sistema localice el producto para poder ubicar los productos rápidamente, y esto debe suceder en menos de 10 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 18: Latencia (Generación Rutas)**
+**Historia de Usuario de Arquitectura 18: Latencia en generación Rutas**
 
 **Nombre:** Generación Veloz de Rutas de Entrega
 
 **Descripción:** Asegurar una generación rápida de las rutas de entrega.
 
-**Historia:** Como Administrador de Logística, cuando genere las rutas de entrega, dado que el sistema opera normalmente, quiero que el sistema genere las rutas de entrega de forma óptima para poder planificar las entregas de manera eficiente, y esto debe suceder en menos de 5 segundos.
+**Historia:** Como Administrador de Logística, cuando genere las rutas de entrega, dado que el sistema opera normalmente, quiero que el sistema genere las rutas de entrega de forma óptima para poder planificar las entregas de manera eficiente, y esto debe suceder en menos de 30 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 19: Latencia (Actualización Mapa)**
+**Historia de Usuario de Arquitectura 19: Latencia actualización del mapa**
 
 **Nombre:** Actualización Fluida del Mapa de Camiones
 
 **Descripción:** Mantener una visualización fluida y actualizada de la ubicación de los camiones.
 
-**Historia:** Como Administrador de Logística, cuando visualice la ubicación de los camiones, dado que el sistema opera normalmente, quiero que el sistema muestre la ubicación de los camiones en el mapa para poder monitorear las entregas en tiempo real, y esto debe suceder en menos de 500 milisegundos.
+**Historia:** Como Administrador de Logística, cuando visualice la ubicación de los camiones, dado que el sistema opera normalmente, quiero que el sistema muestre la ubicación de los camiones en el mapa para poder monitorear las entregas en tiempo cercano al real y que la visualización se de en menos de 30 segundos.
 
 ---
 
-**Historia de Usuario de Arquitectura 20: Latencia (Consulta Vendedor)**
+**Historia de Usuario de Arquitectura 20: Latencia en consulta de vendedor**
 
 **Nombre:** Acceso Rápido a la Información del Vendedor
 
 **Descripción:** Permitir el acceso rápido a la información de planes, metas, tiendas e histórico de ventas de un vendedor.
 
-**Historia:** Como Administrador de Ventas, cuando consulte los planes, metas, tiendas y histórico de ventas de un vendedor, dado que el sistema opera normalmente, quiero que el sistema presente la información del vendedor para poder realizar seguimiento al desempeño de los vendedores, y esto debe suceder en menos de 2 segundos.
+**Historia:** Como Administrador de Ventas, cuando consulte los planes, metas, tiendas y histórico de ventas de un vendedor, dado que el sistema opera normalmente, quiero que el sistema presente la información del vendedor para poder realizar seguimiento al desempeño de los vendedores, y esto debe suceder en menos de 5 segundos.
 
----
-
-**Historia de Usuario de Arquitectura 21: Confiabilidad**
-
-**Nombre:** Manejo de Errores en Ruta y Pedidos
-
-**Descripción:** Detectar y corregir errores en el cálculo de rutas y preparación de pedidos.
-
-**Historia:** Como Administrador de Logística, cuando haya un error en el cálculo de una ruta o en la preparación de un pedido, dado que el sistema opera normalmente, quiero que el sistema detecte y corrija el error para mantener la promesa de entrega en 48 horas, y esto debe suceder en menos de 2 segundos.
