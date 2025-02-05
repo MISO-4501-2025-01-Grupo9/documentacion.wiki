@@ -5,18 +5,18 @@ Escenario 1.1
 |ID: RC-001 - Escenario 1.1 | Disponibilidad | Version | 1 |
 |----------------------------|----------------|---------|---|
 | **Fuente**                 | **Estimulo**   | **Artefacto**                       | **Ambiente**                                 |
-| Vendedor                   | Solicitud de acceso al módulo de registro de fabricantes durante alta demanda matutina. | Módulo de Registro de Fabricantes | Operación normal en horario pico (9:00-10:00 AM) |
+| Vendedor                   | Solicitud de Registro de nuevo fabricante. | Módulo de Registro de Fabricantes | Operación normal |
 | **Respuesta**              | **Medida de la Respuesta** |
-| El sistema responde y permite la navegación en el módulo. | Disponibilidad 99% y respuesta en menos de 2 segundos. |
+| El sistema responde y permite el registro de navegantos| Disponibilidad 99% 7x24x365 |
 
 Escenario 1.2
 
-| ID: RC-001 - Escenario 1.2 | Disponibilidad | Version | 1 |
-|----------------------------|----------------|---------|---|
-| **Fuente**                 | **Estimulo**   | **Artefacto**                       | **Ambiente**                                   |
-| Vendedor                   | Acceso durante una ventana de mantenimiento parcial programado. | Módulo de Registro de Fabricantes | Operación normal con mantenimiento rotativo (1% del tiempo) |
-| **Respuesta**              | **Medida de la Respuesta** |
-| El sistema continúa respondiendo sin afectar la operatividad. | Disponibilidad documentada del 99% mediante monitoreo. |
+| ID: RC-001 - Escenario 1.2 | Latencia | Version | 1 |
+|---|---|---|---|
+|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
+|Administrador del sistema| Carga masiva de productos del frabricante | Sistema | Operación normal |
+|**Respuesta**|**Medida de la Respuesta**|
+|El sistema carga y valida la información de los productos. |La carga masiva de productos debe realizarse en menos de 3 segundos.|
 
 ---
 
