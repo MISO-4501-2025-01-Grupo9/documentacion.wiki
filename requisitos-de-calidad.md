@@ -47,7 +47,7 @@
 
 ### Requisito de Calidad 6
 
-|ID: RC-006| Seguridad | Version | 1 |
+|ID: RC-006| Confidencialidad | Version | 1 |
 |---|---|---|---|
 | **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
 | Vendedor | Intenta consultar clientes de otro vendedor | Consulta de clientes por parte de los vendedores | Operación Normal |
