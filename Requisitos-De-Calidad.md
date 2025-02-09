@@ -1,5 +1,3 @@
-## Requisitos de Calidad
-
 ### Requisito de Calidad 1
 
 |ID: RC-001| Disponibilidad | Version | 1 |
