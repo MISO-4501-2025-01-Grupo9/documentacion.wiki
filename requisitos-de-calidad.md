@@ -2,72 +2,134 @@
 
 ### Requisito de Calidad 1
 
-| ID: RC-001 | Disponibilidad | Version | 1 |
+|ID: RC-001| Disponibilidad | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Vendedor| Acceso al módulo de registro de fabricantes | Sistema | Operación normal |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema responde a la solicitud de acceso. | El sistema debe estar disponible un 99% del tiempo |
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Solicitud de Registro de nuevo proveedor | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema responde y permite el registro | Disponibilidad 99% 7x24x365 |
 
 ### Requisito de Calidad 2
 
-| ID: RC-002 | Disponibilidad | Version | 1 |
+|ID: RC-002| Latencia | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Vendedor| Registro de pedidos | Sistema | Picos de demanda |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema procesa los pedidos sin degradación significativa del rendimiento. | El sistema debe procesar 100 pedidos/minuto, escalando a 400 pedidos/minuto durante periodos de hasta una hora.|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Carga masiva de productos del proveedor | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema responde y permite el registro | La carga masiva de productos debe realizarse en menos de 3 segundos. |
 
 ### Requisito de Calidad 3
 
-| ID: RC-003 | Disponibilidad | Version | 1 |
+|ID: RC-003| Disponibilidad | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Administrador de Logística| Generación de rutas de entrega | Sistema | Operación normal |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema genera las rutas de entrega de forma óptima. | El sistema debe generar rutas para 20 camiones en < 30 segundos|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Registro individual de un producto de un proveedor | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema responde y permite el registro | Disponibilidad 99% 7x24x365 |
 
 ### Requisito de Calidad 4
 
-| ID: RC-004 | Disponibilidad | Version | 1 |
+|ID: RC-004| Disponibilidad | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Vendedor| Solicitud de recomendación de ubicación de productos | Sistema | Operación normal  |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema genera la recomendación de ubicación de productos. | El sistema debe procesar 20 solicitudes/minuto, escalando a 100 solicitudes/minuto durante periodos de hasta una hora.|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Carga masiva de productos del proveedor | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema responde y permite el registro | Disponibilidad 99% 7x24x365 |
 
 ### Requisito de Calidad 5
 
-| ID: RC-005 | Seguridad | Version | 1 |
+|ID: RC-005| Integración | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-| Usuario | Intento de acceso no autorizado | Sistema | Operación normal |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema bloquea el acceso no autorizado y registra el evento.| bloqueo de usuario luego de 3 intentos fallidos |
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Compras | Consulta de Inventario para una compra | Modulo de compras | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El Módulo de compras usa la informacion del Módulo de inventario | La información del inventario se importa en menos de 2 segundos |
 
 ### Requisito de Calidad 6
 
-| ID: RC-006 | Usabilidad | Version | 1 |
+|ID: RC-006| Seguridad | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Tendero| Registro en la app móvil | Sistema | Operación normal |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema permite el registro del tendero de forma intuitiva y rápida. | El tendero debe poder registrarse en menos de 3 minutos.|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Intenta consultar clientes de otro vendedor | Consulta de clientes por parte de los vendedores | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema solo permite que cada vendedor vea sus propios clientes | El sistema deniega el acceso a la información de clientes de otros vendedores. |
 
 ### Requisito de Calidad 7
-
-| ID: RC-007 | Facilidad de Modificación  | Version | 1 |
+|ID: RC-007| Latencia | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Administrador del Sistema| Modificación, actualización o mejora del algoritmo de optimización de compras | Sistema | Desarrollo / Mantenimiento |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema permite la modificación del algoritmo sin afectar otras funcionalidades. | El algoritmo debe poder ser modificado, actualizado o mejorado en menos de 120 horas/hombre.|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Creación de pedido en línea | Modulo de ventas | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema procesa el pedido | El sistema debe procesar 100 pedidos por minuto. |
 
 ### Requisito de Calidad 8
 
-| ID: RC-008 | Facilidad de Modificación  | Version | 1 |
+|ID: RC-008| Escalabilidad | Version | 1 |
 |---|---|---|---|
-|**Fuente**|**Estimulo**|**Artefacto**|**Ambiente**|
-|Administrador del Sistema| Modificación de reglas tributarias y legales de un producto en un país | Sistema | Desarrollo / Mantenimiento |
-|**Respuesta**|**Medida de la Respuesta**|
-|El sistema permite la modificación de las reglas sin afectar otras funcionalidades.| La modificación de las reglas tributarias y legales debe porder realizarse en menos de 120 horas/hombre.|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Creación de pedido en línea | Modulo de ventas | Alta demanda |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema procesa los pedidos | El sistema debe procesar 400 pedidos por minuto durante periodos de hasta una hora. |
+
+### Requisito de Calidad 9
+
+|ID: RC-009| Seguridad | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Intento de acceso al módulo sin credenciales válidas | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema deniega el acceso | Se niega el acceso al usuario y se registra el intento fallido en un log del sistema. |
+
+### Requisito de Calidad 10
+
+|ID: RC-010| Seguridad | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Aplicacion Movil | Intento de acceso a la aplicación sin credenciales válidas | Aplicacion Movil | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema deniega el acceso | Se niega el acceso al usuario y se registra el intento fallido en un log del sistema. |
+
+### Requisito de Calidad 11
+
+|ID: RC-011| Disponibilidad | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Aplicacion Movil | Acceso y uso de la aplicacion | Aplicacion Movil | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| La aplicacion responde y permite el registro de información | Disponibilidad 99% 7x24x365 |
+
+### Requisito de Calidad 12
+
+|ID: RC-012| Seguridad | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Registro de información en el módulo de proveedores | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| La aplicación registra la actividad del usuario | Se genera un log detallado con el usuario, la acción realizada y la marca de tiempo. |
+
+### Requisito de Calidad 13
+
+|ID: RC-013| Latencia | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Registro individual de información (proveedor o producto) | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema confirma el registro de la información | El registro se completa en un máximo de 1 segundo. |
+
+### Requisito de Calidad 14
+
+|ID: RC-014| Latencia | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Proveedores Web | Solicitud de reportes y consultas | Módulo de Proveedores Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| El sistema genera los reportes | Los reportes se generan en un máximo de 2 segundos. |
+
+### Requisito de Calidad 15
+
+|ID: RC-015| Latencia | Version | 1 |
+|---|---|---|---|
+| **Fuente** | **Estimulo** | **Artefacto** | **Ambiente** |
+| Usuario Módulo Logística Web | Generación de rutas de entrega | Módulo de Logística Web | Operación Normal |
+| **Respuesta**         | **Medida de la Respuesta** |
+| Generación de ruta de entrega | El cálculo se debe realizar en menos de 5 segundos. |
