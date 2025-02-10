@@ -1,1 +1,1 @@
-[Definición de frameworks y ambientes.pdf](https://github.com/user-attachments/files/18726529/Definicion.de.frameworks.y.ambientes.pdf)
+[Definición de frameworks y ambientes-2.pdf](https://github.com/user-attachments/files/18727285/Definicion.de.frameworks.y.ambientes-2.pdf)
